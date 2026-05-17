@@ -1,0 +1,64 @@
+{
+  "name": "Cinema Hub",
+  "version": "2.0",
+  "background": "https://i.imgur.com/3ZQ3ZQy.jpg",
+  "menus": [
+    {
+      "title": "🎬 Фильмы",
+      "items": [
+        {
+          "title": "YouTube Movies",
+          "subtitle": "Бесплатные фильмы",
+          "image": "https://i.imgur.com/8Km9tLL.jpg",
+          "url": "https://www.youtube.com/movies"
+        },
+        {
+          "title": "Netflix",
+          "subtitle": "Сериалы и фильмы",
+          "image": "https://i.imgur.com/0rVeh1H.jpg",
+          "url": "https://www.netflix.com"
+        },
+        {
+          "title": "MEGOGO",
+          "subtitle": "Онлайн кинотеатр",
+          "image": "https://i.imgur.com/5wQnYpR.jpg",
+          "url": "https://megogo.net"
+        }
+      ]
+    },
+    {
+      "title": "📺 Видео",
+      "items": [
+        {
+          "title": "YouTube",
+          "subtitle": "Главная платформа",
+          "image": "https://i.imgur.com/2nCt3Sbl.jpg",
+          "url": "https://m.youtube.com"
+        },
+        {
+          "title": "Тренды",
+          "subtitle": "Популярное сейчас",
+          "image": "https://i.imgur.com/4AiXzf8.jpg",
+          "url": "https://m.youtube.com/feed/trending"
+        }
+      ]
+    },
+    {
+      "title": "⚙️ Сервисы",
+      "items": [
+        {
+          "title": "Google",
+          "subtitle": "Поиск",
+          "image": "https://i.imgur.com/Vv5oC3B.jpg",
+          "url": "https://www.google.com"
+        },
+        {
+          "title": "Wikipedia",
+          "subtitle": "Энциклопедия",
+          "image": "https://i.imgur.com/9Z3fY1m.jpg",
+          "url": "https://www.wikipedia.org"
+        }
+      ]
+    }
+  ]
+}
